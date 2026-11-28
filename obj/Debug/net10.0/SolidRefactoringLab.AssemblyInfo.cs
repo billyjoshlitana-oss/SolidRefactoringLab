@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SolidRefactoringLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc6b4a0ed69690ecd593aebf8b6cc514be08df41")]
 [assembly: System.Reflection.AssemblyProductAttribute("SolidRefactoringLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SolidRefactoringLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
